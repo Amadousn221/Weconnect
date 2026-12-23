@@ -1,0 +1,27 @@
+WECONNECT — Maquette multipage reliée
+=====================================
+1. Extraire TOUT le contenu du ZIP dans un nouveau sous-dossier de :
+   C:\Users\amado\Documents\Projets\We Connect
+2. Ouvrir index.html dans le navigateur.
+3. Conserver le dossier assets à côté des fichiers HTML.
+   Pour utiliser un serveur local : python -m http.server 8000
+   puis ouvrir http://localhost:8000.
+
+13 pages : accueil, cartes NFC, Wallet, signature email, plaques NFC,
+capture de leads, intégrations, fonctionnalités, tarifs, blog,
+commande NFC, devis professionnel, connexion.
+
+Les boutons de commande présélectionnent le produit (carte/plaque).
+Les boutons devis/démo/échantillon présélectionnent la demande.
+Les liens de ressources vers le blog peuvent présélectionner une catégorie.
+Les liens sans destination fournie (réseaux sociaux, pages juridiques,
+documentation, traduction EN, outils non créés) sont désactivés.
+Les visuels décoratifs ne sont pas des destinations.
+Les formulaires, l'authentification et le panier restent des simulations :
+aucun backend, aucun achat et aucun envoi réel n'ont été connectés.
+
+Les 595 liens de navigation de la maquette ont été vérifiés statiquement :
+aucune cible de page ni ancre de navigation inexistante.
+Les ressources locales et la syntaxe JavaScript sont vérifiées statiquement.
+Le test dans un navigateur n'a pas pu être exécuté dans l'environnement
+de création (exécutable Chromium indisponible).
