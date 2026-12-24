@@ -14,7 +14,7 @@
 @media(max-width:767px){.cw-login-brand .weconnect-logo{width:170px!important}}
 
 /* Navigation principale : taille de texte de base. */
-@media(min-width:768px){.navbar .navbar-list>.navbar-list-item .navbar-dropdown-text,.navbar .navbar-list>.navbar-list-item .navbar-list-item-link{font-size:var(--titres--title-s)!important}}
+@media(min-width:768px){.navbar .navbar-list>.navbar-list-item .navbar-dropdown-text,.navbar .navbar-list>.navbar-list-item .navbar-list-item-link{font-size:calc(var(--titres--title-s) - 2px)!important}}
 
 /* Menus de navigation : panneau stable et lisible sur ordinateur. */
 @media(min-width:768px){
