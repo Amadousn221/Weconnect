@@ -1,0 +1,6 @@
+/* Sections empilées : pages de présentation. */
+.wc-stack-page{isolation:isolate}
+.wc-stack-page>.wc-stack-panel{position:sticky!important;top:var(--wc-stack-top,80px);z-index:var(--wc-stack-order,1);box-shadow:0 -12px 32px #00182418;background-clip:padding-box}
+.wc-stack-page>.homepage-hero{box-shadow:none}
+.wc-stack-page>.footer{position:relative;z-index:100}
+@media(max-width:767px),(prefers-reduced-motion:reduce){.wc-stack-page>.wc-stack-panel{position:relative!important;top:auto;box-shadow:none}}

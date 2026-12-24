@@ -1,0 +1,35 @@
+/* Démonstration originale Dakar Print Group dans la zone visuelle du hero. */
+#accueil .wc-djilani-hero{background:radial-gradient(ellipse at 105% 103%,#788bed 0%,#3859c5 27%,#101c55 56%,transparent 80%),linear-gradient(115deg,#041126 18%,#080f2b 68%,#152c77 100%);overflow:hidden}
+.wc-djilani-stage{position:absolute;left:44%;right:5%;top:10%;height:58%;perspective:1200px;pointer-events:none}
+.wc-djilani-card-position{position:absolute;width:82%;aspect-ratio:1.585;left:9%;top:24%;transform:rotate(12deg) rotateX(10deg);animation:wc-card-position 15s infinite ease-in-out}
+.wc-djilani-card-flip{width:100%;height:100%;position:relative;transform-style:preserve-3d;animation:wc-card-flip 15s infinite ease-in-out}
+.wc-djilani-face{position:absolute;inset:0;border-radius:clamp(8px,1.1vw,18px);backface-visibility:hidden;box-shadow:0 18px 45px #0005;overflow:hidden;background-image:url('djilani-carte-demo.png');background-repeat:no-repeat;background-size:105% 209%;background-position:50% 1.5%;background-color:white}
+.wc-djilani-back{transform:rotateY(180deg);background-position:50% 98%;background-color:#080082}
+.wc-djilani-phone{position:absolute;box-sizing:border-box;right:13%;top:0;height:100%;aspect-ratio:0.50;background:#171b24;border:2px solid #78818e;border-radius:clamp(18px,2vw,32px);padding:7px;box-shadow:0 22px 55px #0007;opacity:0;transform:translateY(40px) scale(.90);animation:wc-phone-in 15s infinite ease-in-out}
+.wc-djilani-screen{position:relative;width:100%;height:100%;overflow:hidden;border-radius:clamp(12px,1.5vw,25px);background:white}
+.wc-djilani-profile-scroll{width:100%;position:absolute;top:0;left:0;animation:wc-profile-scroll 15s infinite ease-in-out}
+.wc-djilani-profile-scroll img{display:block;width:238.14%;max-width:none!important;height:auto;margin-left:-69.08%}
+.wc-djilani-camera{position:absolute;top:9px;left:39%;width:22%;height:7px;background:#171b24;border-radius:0 0 7px 7px}
+@keyframes wc-card-position{0%,30%{transform:rotate(12deg) rotateX(10deg);opacity:1}42%,80%{transform:translate(-19%,35%) rotate(-10deg) scale(.53);opacity:1}90%{opacity:0;transform:translate(-19%,35%) rotate(-10deg) scale(.53)}96%{opacity:0;transform:rotate(12deg) rotateX(10deg)}100%{opacity:1;transform:rotate(12deg) rotateX(10deg)}}
+@keyframes wc-card-flip{0%,17%{transform:rotateY(180deg)}25%,32%{transform:rotateY(360deg)}40%,80%{transform:rotateY(540deg)}90%,100%{transform:rotateY(540deg)}}
+@keyframes wc-phone-in{0%,30%{opacity:0;transform:translateY(40px) scale(.9)}40%,80%{opacity:1;transform:translateY(0) scale(1)}90%,100%{opacity:0;transform:translateY(40px) scale(.9)}}
+@keyframes wc-profile-scroll{0%,48%{transform:translateY(0)}68%,80%{transform:translateY(-17%)}90%,100%{transform:translateY(0)}}
+@media(max-width:767px){#accueil .wc-djilani-hero{position:relative;min-height:760px;height:100vh}.wc-djilani-stage{left:5%;right:5%;top:54%;height:42%}.wc-djilani-card-position{width:78%;left:11%;top:22%}.wc-djilani-phone{right:12%;height:100%}}
+@media(prefers-reduced-motion:reduce){.wc-djilani-card-position,.wc-djilani-card-flip,.wc-djilani-phone,.wc-djilani-profile-scroll{animation:none!important}.wc-djilani-phone{display:none}}
+
+#accueil:has(.wc-djilani-hero) .navbar:not(.is-scrolled){background-color:#041126}
+@media(max-width:767px){.wc-djilani-stage{top:58%;height:38%}}
+/* Deux démonstrations synchronisées, 10 secondes chacune. */
+.wc-demo-first{animation:wc-show-first 20s linear infinite}
+.wc-demo-second{animation:wc-show-second 20s linear infinite}
+.wc-djilani-stage .wc-djilani-card-position,.wc-djilani-stage .wc-djilani-card-flip,.wc-djilani-stage .wc-djilani-phone,.wc-djilani-stage .wc-djilani-profile-scroll{animation-duration:10s}
+@keyframes wc-show-first{0%,49.99%{visibility:visible}50%,100%{visibility:hidden}}
+@keyframes wc-show-second{0%,49.99%{visibility:hidden}50%,100%{visibility:visible}}
+.wc-demo-second .wc-djilani-front{background-image:url('badara-carte-recto.png');background-size:100% 100%;background-position:center}
+.wc-demo-second .wc-djilani-back{background-image:url('badara-carte-verso.png');background-size:100% 100%;background-position:center;background-color:#0078bd;container-type:inline-size}
+.wc-badara-role{position:absolute;left:9%;top:76%;width:60.5%;height:10%;background:#0078bd;color:white;font-family:Arial,sans-serif;font-weight:400;font-size:3.35cqw;line-height:1.45;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.wc-demo-first{animation:none;visibility:visible}.wc-demo-first .wc-djilani-card-flip{transform:rotateY(180deg)}.wc-demo-second{display:none;animation:none}}
+
+/* Approche NFC Djilani, intégrée sur fond transparent. */
+.wc-approche-stage{display:flex;align-items:center;justify-content:center;top:4%;height:66%}.wc-approche-canvas{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:767px){.wc-approche-stage{top:55%;height:42%}}

@@ -1,0 +1,44 @@
+/* WeConnect: logo blanc transparent, proportions originales conservées. */
+.weconnect-logo{display:inline-block!important;position:relative;overflow:hidden;width:176px!important;height:auto!important;aspect-ratio:5.6;flex-shrink:0;vertical-align:middle;background:transparent;line-height:0}
+.weconnect-logo>img{position:absolute;display:block;width:108%!important;max-width:none!important;height:auto!important;left:-5.8%;top:-48%;margin:0;object-fit:contain}
+.footer .weconnect-logo{width:200px!important}
+.w-nav-brand:has(.weconnect-logo){flex-shrink:0}
+.navbar .weconnect-logo{width:145px!important}
+.weconnect-order-logo{width:120px!important;margin-left:8px}
+@media(max-width:767px){.navbar .weconnect-logo{width:120px!important}.weconnect-logo{width:144px!important}.footer .weconnect-logo{width:176px!important}.weconnect-order-logo{width:96px!important;margin-left:0}}
+@media(min-width:768px){.navbar .navbar-burger-icon{display:none!important}.navbar .w-nav-menu{display:block!important}}
+
+/* Variante sombre pour le logo de la page de connexion. */
+.cw-login-brand .weconnect-logo{width:190px!important}
+.cw-login-brand .weconnect-logo>img{filter:brightness(0)}
+@media(max-width:767px){.cw-login-brand .weconnect-logo{width:170px!important}}
+
+/* Navigation principale : taille de texte de base. */
+@media(min-width:768px){.navbar .navbar-list>.navbar-list-item .navbar-dropdown-text,.navbar .navbar-list>.navbar-list-item .navbar-list-item-link{font-size:var(--titres--title-s)!important}}
+
+/* Menus de navigation : panneau stable et lisible sur ordinateur. */
+@media(min-width:768px){
+.navbar .navbar-list>.navbar-list-item .w-dropdown{position:relative}
+.navbar .navbar-list>.navbar-list-item .navbar-menu-open2.w-dropdown-list{display:none!important;position:absolute!important;top:calc(100% + 4px);left:0!important;right:auto!important;width:440px;min-width:440px;max-width:calc(100vw - 32px);padding:24px!important;background:#fff!important;color:#082B3A;border-radius:6px;box-shadow:0 12px 32px #0003;z-index:10001;white-space:normal;flex-direction:row!important;gap:30px!important;align-items:flex-start!important}
+.navbar .navbar-list>.navbar-list-item .w-dropdown.cw-open>.navbar-menu-open2.w-dropdown-list{display:flex!important}
+.navbar .navbar-menu-open2>.navbar-menu-open-column{min-width:0;flex:1;gap:20px}
+.navbar .navbar-menu-open2 .navbar-dropdown-group-items{min-width:0}
+.navbar .navbar-menu-open2 .navbar-dropdown-item-link-text{white-space:normal}
+.navbar .navbar-menu-open2 .navbar-dropdown-group-item-child{display:block}
+}
+@media(max-width:767px){.navbar .navbar-list>.navbar-list-item .navbar-menu-open2.w-dropdown-list{display:none!important}.navbar .navbar-list>.navbar-list-item .w-dropdown.cw-open>.navbar-menu-open2.w-dropdown-list{display:flex!important;position:static!important;width:100%;background:#fff;flex-direction:column;white-space:normal}}
+
+/* Espace suffisant pour les titres et les liens du menu Produits. */
+@media(min-width:768px){
+.navbar .navbar-list>.navbar-list-item .navbar-menu-open2.w-dropdown-list{width:690px;min-width:690px;gap:28px!important}
+.navbar .navbar-menu-open2>.navbar-menu-open-column:first-child{flex:0 0 170px}
+.navbar .navbar-menu-open2>.navbar-menu-open-column:nth-child(2){flex:0 0 180px}
+.navbar .navbar-menu-open2>.navbar-menu-open-column:last-child{flex:1 1 240px}
+}
+
+/* Logo toujours visible dans l'en-tête mobile. */
+@media(max-width:767px){.navbar .w-nav-brand{z-index:2;display:block!important}.navbar .weconnect-logo{width:130px!important;aspect-ratio:2168/725;overflow:visible}.navbar .weconnect-logo>img{position:static;width:100%!important;max-width:100%!important;height:auto!important;object-fit:contain}}
+
+/* Contraste du menu mobile sur fond bleu nuit. */
+@media(max-width:767px){.navbar.cw-mobile-open .nav-menu{color:#fff!important}.navbar.cw-mobile-open .nav-menu .navbar-list-item-link,.navbar.cw-mobile-open .nav-menu .navbar-list-item-toggle,.navbar.cw-mobile-open .nav-menu .navbar-dropdown-text,.navbar.cw-mobile-open .nav-menu .secondary-button,.navbar.cw-mobile-open .nav-menu .secondary-button-label,.navbar.cw-mobile-open .nav-menu .locales-link{color:#fff!important}.navbar.cw-mobile-open .nav-menu .secondary-button{border-color:#fff!important}.navbar.cw-mobile-open .nav-menu .navbar-menu-open2,.navbar.cw-mobile-open .nav-menu .navbar-menu-open2 .navbar-dropdown-item-link-text:not(.text-accent){color:#082B3A!important}}
+
